@@ -1,6 +1,6 @@
 <h1 align="center">
-  <img src="Rimelock/Assets.xcassets/AppIcon.appiconset/icon_256x256@2x.png" width="40" height="40" align="top" alt="Rimelock icon">&nbsp;
-  Rimelock
+  <img src="docs/assets/logo-icon.svg" width="40" height="40" align="top" alt="Rimelock icon">
+  &nbsp;Rimelock
 </h1>
 
 <p align="center">
@@ -10,13 +10,15 @@
 
 <p align="center">
   <a href="../../releases/latest"><img src="https://img.shields.io/badge/Download_for_macOS-7C3AED?style=for-the-badge&logo=apple&logoColor=white" alt="Download for macOS"></a>
+  &nbsp;
+  <a href="https://tsimbalist.github.io/Rimelock/"><img src="https://img.shields.io/badge/Website-4A5578?style=for-the-badge" alt="Website"></a>
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/github/v/release/Tsimbalist/Rimelock?style=flat-square&color=7C3AED&label=release" alt="Release">
   <img src="https://img.shields.io/github/stars/Tsimbalist/Rimelock?style=flat-square&color=7C3AED" alt="Stars">
-  <img src="https://img.shields.io/badge/macOS-14%2B-1F2937?style=flat-square&logo=apple&logoColor=white" alt="macOS 14+">
-  <img src="https://img.shields.io/badge/license-GPL--3.0-1F2937?style=flat-square" alt="License">
+  <img src="https://img.shields.io/badge/macOS-14%2B-3B4458?style=flat-square&logo=apple&logoColor=white" alt="macOS 14+">
+  <img src="https://img.shields.io/badge/license-GPL--3.0-3B4458?style=flat-square" alt="License">
 </p>
 
 ---
